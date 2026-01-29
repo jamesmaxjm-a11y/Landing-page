@@ -1,0 +1,118 @@
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    background-color: #1f2937;
+    color: white;
+}
+
+.nav a {
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1f2937;
+    padding:  20px 100px;
+    color: white;
+    align-items: center;
+    }
+
+.hero button {
+    background-color: blue;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+.hero hero-text {
+    margin: 50px;
+
+}
+.hero-image {
+    display: flex;
+    background-color: grey;
+    color: white;
+    width: 400px;
+    height: 200px;
+   justify-content: center;
+    align-items: center;
+}
+.info {
+    text-align: center;
+    padding: 60px;
+}
+.info-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.square {
+width: 120px;
+height: 120px;
+border: 3px solid blue;
+
+border-radius: 10px;
+
+}
+
+.Quote {
+    display: flex;
+    background-color: #D3D3D3;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 100px;
+    font-style: italic;
+    align-items: center;
+    flex-direction: column;
+}
+
+.paragraph {
+    width: 700px;
+    font-size: x-large;
+}
+
+.Thor {
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: 700;
+   align-items: center;
+}
+
+.cta {
+    padding: 80px;
+}
+
+.cta-box {
+    display: flex;
+    color: white;
+    background-color: blue;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    padding: 40px;
+    
+
+}
+
+.cta button {
+   background-color: blue;
+   color: white;
+  border-color: white;
+   border-radius: 5px;
+
+}
+    
+.Footer {
+    display: flex;
+    padding: 30px;
+    background-color: black;
+    color: white;
+    justify-content: center;
+
+}
